@@ -102,8 +102,8 @@ An automated install script is included for **Ubuntu 22.04 and 24.04**. It extra
 ```bash
 git clone https://github.com/Meetsuthar32778/2808-A658-fingerprint-arch-linux-driver.git
 cd 2808-A658-fingerprint-arch-linux-driver
-chmod +x install-ubuntu.sh
-sudo ./install-ubuntu.sh
+chmod +x install_ubuntu.sh
+sudo ./install_ubuntu.sh
 ```
 
 After the script completes, go to **Settings → Users → Fingerprint Login** to enroll.
